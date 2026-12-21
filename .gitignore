@@ -1,27 +1,111 @@
-# Python virtual environment
+
+# ==========================================
+# Multi-University Helpdesk RAG
+# ==========================================
+
+# Python virtual environments
 venv/
 .venv/
+env/
+ENV/
+env.bak/
+venv.bak/
 
-# Python cache
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
 
 # Hugging Face model cache
 HuggingFace_Cache/
 .cache/
 .cache/huggingface/
 
-# Temporary files
+# Temporary files and logs
 Python_Temp/
 Python_Pip_Cache/
 *.log
+tempCodeRunnerFile.py
 
 # Environment variables and secrets
 .env
 .env.*
+.envrc
+.streamlit/secrets.toml
 
-# Jupyter temporary files
+# Jupyter Notebook
 .ipynb_checkpoints/
+.ipython/
+profile_default/
+ipython_config.py
 
-# VS Code local settings
+# Build and distribution files
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Testing and coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+
+# Python tools
+.pybuilder/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.pytest_cache/
+
+# Django and Flask
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+
+# Documentation build
+docs/_build/
+site/
+
+# IDE settings
 .vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# Packaging and installer files
+pip-log.txt
+pip-delete-this-directory.txt
+*.manifest
+*.spec
+.pypirc
+
+# Other environments
+conda-meta/
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
+
+# Miscellaneous
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
